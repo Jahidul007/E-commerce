@@ -66,6 +66,3 @@ dependencies {
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.1.1'
 }
 
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
